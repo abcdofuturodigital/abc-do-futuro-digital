@@ -1,10 +1,10 @@
 <script setup>
 import HeroSection from './components/HeroSection.vue'
-import DorSection from './components/DorSection.vue'
+import ApresentaSection from './components/ApresentaSection.vue'
 import KitSection from './components/KitSection.vue'
 import PaginasSection from './components/PaginasSection.vue'
-import ParaQuemSection from './components/ParaQuemSection.vue'
-import RecebeSection from './components/RecebeSection.vue'
+import BeneficiosSection from './components/BeneficiosSection.vue'
+import FormatoSection from './components/FormatoSection.vue'
 import OfertaSection from './components/OfertaSection.vue'
 import GarantiaSection from './components/GarantiaSection.vue'
 import FaqSection from './components/FaqSection.vue'
@@ -16,11 +16,11 @@ import CtaFixo from './components/CtaFixo.vue'
 <template>
   <main>
     <HeroSection />
-    <DorSection />
+    <ApresentaSection />
     <KitSection />
     <PaginasSection />
-    <ParaQuemSection />
-    <RecebeSection />
+    <BeneficiosSection />
+    <FormatoSection />
     <OfertaSection />
     <GarantiaSection />
     <FaqSection />
