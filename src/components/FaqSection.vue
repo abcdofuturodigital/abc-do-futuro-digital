@@ -16,7 +16,7 @@
       </details>
       <details>
         <summary>Serve para qual idade ou ano?</summary>
-        <p>Para crianças em fase de alfabetização: educação infantil e primeiros anos do ensino fundamental, inclusive em reforço. Conteúdo alinhado à BNCC.</p>
+        <p>Para crianças em fase de alfabetização: Educação Infantil e primeiros anos do Ensino Fundamental, inclusive em reforço. Conteúdo alinhado à BNCC.</p>
       </details>
       <details>
         <summary>E se meu filho já conhece as vogais?</summary>

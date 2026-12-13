@@ -24,9 +24,9 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
       <article class="kit-card">
         <img :src="CapaVogais" alt="Capa do Caderno das Vogais" loading="lazy">
         <div class="kit-body">
-          <span class="tag">Passo 2 · com gabarito</span>
+          <span class="tag">Passo 2</span>
           <h3>Caderno das Vogais</h3>
-          <p>Reconhecimento e traçado guiado de A, E, I, O, U, ligando cada vogal ao som e à figura. Gabarito incluído.</p>
+          <p>Reconhecimento e traçado guiado de A, E, I, O, U, ligando vogal, som e figura. Gabarito incluído.</p>
         </div>
       </article>
       <article class="kit-card">
@@ -42,14 +42,14 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
         <div class="kit-body">
           <span class="tag tag-bonus">Bônus incluído</span>
           <h3>Sílabas Complexas</h3>
-          <p>CH, LH, NH, BR e os outros encontros das palavras de verdade, com leitura e escrita.</p>
+          <p>CH, LH, NH, BR e os outros encontros das palavras de verdade, com atividades de leitura e escrita.</p>
         </div>
       </article>
       <article class="kit-card">
         <img :src="CapaLivroColorir" alt="Capa do Livro de Colorir Animais da Fazenda, bônus do kit" loading="lazy">
         <div class="kit-body">
           <span class="tag tag-bonus">Bônus incluído</span>
-          <h3>Livro de Colorir Animais da Fazenda</h3>
+          <h3>Livro de Colorir</h3>
           <p>Uma atividade leve e divertida com animais da fazenda e seus nomes para colorir, que também estimula a coordenação motora fina.</p>
         </div>
       </article>
