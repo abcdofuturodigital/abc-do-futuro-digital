@@ -6,7 +6,7 @@ import PaginaSilabasFamiliaC from '../assets/pagina-silabas-familia-c.js'
 import PaginaLeituraGatoPato from '../assets/pagina-leitura-gato-pato.js'
 import PaginaComplexasCCh from '../assets/pagina-complexas-c-ch.js'
 import PaginaColorirCavalo from '../assets/pagina-colorir-cavalo.js'
-import PaginaColorirPavao from '../assets/pagina-colorir-pavao.js'
+import PaginaColorirVaca from '../assets/pagina-colorir-vaca.js'
 </script>
 
 <template>
@@ -45,7 +45,7 @@ import PaginaColorirPavao from '../assets/pagina-colorir-pavao.js'
         <figcaption>Bônus: Livro de Colorir<span>Animal e nome para colorir, com modelo colorido</span></figcaption>
       </figure>
       <figure class="page">
-        <img :src="PaginaColorirPavao" alt="Página do Livro de Colorir: pavão e a palavra PAVÃO para colorir" loading="lazy">
+        <img :src="PaginaColorirVaca" alt="Página do Livro de Colorir: vaca e a palavra VACA para colorir, com modelo colorido" loading="lazy">
         <figcaption>Animais da fazenda<span>Desenhos grandes, fáceis de pintar</span></figcaption>
       </figure>
     </div>

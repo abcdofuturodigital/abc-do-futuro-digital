@@ -6,11 +6,8 @@
         <span class="kicker">Oferta</span>
         <h2>Tudo o que você recebe</h2>
         <ul class="checklist">
-          <li>Caderno de Coordenação Motora</li>
-          <li>Caderno das Vogais, com gabarito</li>
-          <li>Caderno de Sílabas Simples</li>
-          <li>Bônus: Caderno de Sílabas Complexas, sem custo extra</li>
-          <li>Bônus: Livro de Colorir Animais da Fazenda, sem custo extra</li>
+          <li>3 cadernos na ordem da alfabetização: Coordenação Motora, Vogais e Sílabas Simples</li>
+          <li>2 bônus sem custo extra: Sílabas Complexas e Livro de Colorir Animais da Fazenda</li>
           <li>PDF pronto para imprimir, alinhado à BNCC</li>
           <li>Garantia de 7 dias pela Hotmart</li>
         </ul>

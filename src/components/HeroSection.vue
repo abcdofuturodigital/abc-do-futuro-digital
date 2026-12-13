@@ -43,7 +43,7 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
           <div class="price-note">3 cadernos + 2 bônus<br>pagamento único</div>
         </div>
         <a class="cta" href="https://pay.hotmart.com/G108080766B?checkoutMode=10&amp;bid=1792293294853">QUERO MEU KIT AGORA</a>
-        <p class="cta-note">Pagamento pela Hotmart · PDF no seu e-mail após a confirmação · garantia de 7 dias</p>
+        <p class="cta-note">Pagamento pela Hotmart · garantia de 7 dias</p>
       </div>
     </div>
   </div>

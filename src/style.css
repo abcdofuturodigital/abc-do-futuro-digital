@@ -72,14 +72,14 @@ h2{font-size:clamp(1.75rem,5vw,2.15rem);margin:12px 0 8px}
 /* 3. O que está incluído — creme, cards brancos */
 .kit{background:var(--cream)}
 .kit-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}
-.kit-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(11,46,95,.07)}
+.kit-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;height:100%;box-shadow:0 4px 14px rgba(11,46,95,.07)}
 .kit-card:nth-child(4){border-top:5px solid var(--navy)}
 .kit-card:nth-child(5){border-top:5px solid var(--orange)}
 .kit-card>img{width:100%;height:auto}
 .kit-body{padding:16px;display:flex;flex-direction:column;gap:7px;flex:1}
 .tag{align-self:flex-start;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:3px 11px;border-radius:999px;background:var(--navy-soft);color:var(--navy)}
 .tag-bonus{background:var(--orange-soft);color:var(--orange-text)}
-.kit-body h3{font-size:1.12rem}
+.kit-body h3{font-size:1.12rem;min-height:2.3em}
 .kit-body p{color:var(--muted);font-weight:600;font-size:.94rem}
 
 /* 4. Páginas reais — branco */
@@ -94,7 +94,8 @@ h2{font-size:clamp(1.75rem,5vw,2.15rem);margin:12px 0 8px}
 .beneficios{background:var(--cream)}
 .beneficios .kicker{background:var(--orange-soft);color:var(--orange-text)}
 .benef-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
-.benef-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 4px 14px rgba(11,46,95,.07)}
+.benef-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px;height:100%;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(11,46,95,.07)}
+.benef-card .checklist{margin-top:auto}
 .benef-card h3{font-size:1.28rem;margin-bottom:8px}
 .benef-card>p{color:var(--muted);font-weight:600;margin-bottom:12px}
 
@@ -142,8 +143,9 @@ details a{color:var(--orange-text);font-weight:800}
 
 /* 10. Última chamada — creme */
 .final{text-align:center;background:var(--cream);color:var(--ink)}
-.final p{color:var(--muted);font-weight:600;max-width:540px;margin:0 auto 22px}
-.final .cta{max-width:440px;margin:0 auto}
+.final h2{max-width:760px;margin-left:auto;margin-right:auto}
+.final p{color:var(--muted);font-weight:600;max-width:660px;margin:0 auto 22px}
+.final .cta{max-width:540px;margin:0 auto}
 .final .price-line{font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;font-weight:800;font-size:1.5rem;color:var(--navy);margin-bottom:16px}
 footer{background:var(--white);border-top:1px solid var(--line);padding:26px 0 110px;text-align:center;color:var(--muted);font-weight:600;font-size:.92rem}
 footer a{color:var(--orange-text);font-weight:800}
@@ -170,6 +172,7 @@ footer a{color:var(--orange-text);font-weight:800}
   .apresenta-grid,.benef-grid,.offer{grid-template-columns:1fr}
   .kit-grid{grid-template-columns:1fr;gap:14px}
   .kit-card{flex-direction:row}
+  .kit-body h3{min-height:0}
   .kit-card>img{width:118px;flex:none;align-self:flex-start}
   .pages{grid-template-columns:1fr 1fr;gap:12px}
   .steps{grid-template-columns:1fr}

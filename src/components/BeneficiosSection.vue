@@ -21,6 +21,7 @@
           <li>Serve para aula, tarefa de casa e reforço</li>
           <li>Sequência alinhada à BNCC</li>
           <li>Gabarito das vogais para conferir rápido</li>
+          <li>Sílabas Complexas para os alunos que já avançaram</li>
         </ul>
       </div>
     </div>
