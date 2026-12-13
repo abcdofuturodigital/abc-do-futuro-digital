@@ -1,6 +1,5 @@
 <script setup>
 import HeroSection from './components/HeroSection.vue'
-import ApresentaSection from './components/ApresentaSection.vue'
 import KitSection from './components/KitSection.vue'
 import PaginasSection from './components/PaginasSection.vue'
 import BeneficiosSection from './components/BeneficiosSection.vue'
@@ -16,7 +15,6 @@ import CtaFixo from './components/CtaFixo.vue'
 <template>
   <main>
     <HeroSection />
-    <ApresentaSection />
     <KitSection />
     <PaginasSection />
     <BeneficiosSection />

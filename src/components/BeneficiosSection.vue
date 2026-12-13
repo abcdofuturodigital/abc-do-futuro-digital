@@ -20,7 +20,7 @@
         <ul class="checklist">
           <li>Serve para aula, tarefa de casa e reforço</li>
           <li>Sequência alinhada à BNCC</li>
-          <li>Gabaritos de Vogais e Sílabas para conferir rápido</li>
+          <li>Gabaritos de Vogais, Sílabas Simples e Sílabas Complexas para conferir rápido</li>
           <li>Sílabas Complexas para os alunos que já avançaram</li>
         </ul>
       </div>
