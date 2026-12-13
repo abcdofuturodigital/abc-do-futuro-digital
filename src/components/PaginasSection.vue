@@ -5,6 +5,8 @@ import PaginaVogaisQuebraCabeca from '../assets/pagina-vogais-quebra-cabeca.js'
 import PaginaSilabasFamiliaC from '../assets/pagina-silabas-familia-c.js'
 import PaginaLeituraGatoPato from '../assets/pagina-leitura-gato-pato.js'
 import PaginaComplexasCCh from '../assets/pagina-complexas-c-ch.js'
+import PaginaColorirCavalo from '../assets/pagina-colorir-cavalo.js'
+import PaginaColorirPavao from '../assets/pagina-colorir-pavao.js'
 </script>
 
 <template>
@@ -37,6 +39,14 @@ import PaginaComplexasCCh from '../assets/pagina-complexas-c-ch.js'
         <figure class="page">
           <img :src="PaginaComplexasCCh" alt="Página do bônus Sílabas Complexas: completar palavras com C ou CH pelas pistas" loading="lazy">
           <figcaption>Bônus: Sílabas Complexas<span>Completar com C ou CH e produzir frases</span></figcaption>
+        </figure>
+        <figure class="page">
+          <img :src="PaginaColorirCavalo" alt="Página do Livro de Colorir: cavalo e a palavra CAVALO para colorir" loading="lazy">
+          <figcaption>Bônus: Livro de Colorir<span>Animal e nome para colorir, com modelo colorido</span></figcaption>
+        </figure>
+        <figure class="page">
+          <img :src="PaginaColorirPavao" alt="Página do Livro de Colorir: pavão e a palavra PAVÃO para colorir" loading="lazy">
+          <figcaption>Animais da fazenda<span>Desenhos grandes, fáceis de pintar</span></figcaption>
         </figure>
       </div>
     </div>

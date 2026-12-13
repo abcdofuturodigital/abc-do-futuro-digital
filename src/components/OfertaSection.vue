@@ -10,6 +10,7 @@
             <li>Caderno das Vogais, com gabarito</li>
             <li>Caderno de Sílabas Simples</li>
             <li>Bônus: Caderno de Sílabas Complexas, sem custo extra</li>
+            <li>Bônus: Livro de Colorir Animais da Fazenda, sem custo extra</li>
             <li>PDF pronto para imprimir, alinhado à BNCC</li>
             <li>Garantia de 7 dias pela Hotmart</li>
           </ul>

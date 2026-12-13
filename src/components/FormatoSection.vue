@@ -12,7 +12,7 @@
         <div class="step">
           <div class="num">2</div>
           <h3>Receba e baixe</h3>
-          <p>Confirmado o pagamento, os PDFs dos 3 cadernos e do bônus chegam no e-mail que você informar. Sem frete, sem espera.</p>
+          <p>Confirmado o pagamento, os PDFs dos 3 cadernos e dos 2 bônus chegam no e-mail que você informar. Sem frete, sem espera.</p>
         </div>
         <div class="step">
           <div class="num">3</div>

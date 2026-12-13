@@ -11,6 +11,7 @@
             <li>Mantém a prática nas férias, sem montar atividade nenhuma</li>
             <li>No ritmo da criança, um passo de cada vez</li>
             <li>Imprime só a página do dia</li>
+            <li>Livro de colorir para os momentos de diversão</li>
           </ul>
         </div>
         <div class="benef-card">
