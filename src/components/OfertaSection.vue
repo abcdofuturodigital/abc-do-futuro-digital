@@ -25,4 +25,6 @@
     </div>
   </div>
 </section>
+
+<!-- 8. Garantia -->
 </template>

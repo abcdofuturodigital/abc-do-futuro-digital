@@ -26,4 +26,6 @@
     </div>
   </div>
 </section>
+
+<!-- 6. Formato PDF e impressão -->
 </template>

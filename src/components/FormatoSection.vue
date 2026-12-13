@@ -22,4 +22,6 @@
     </div>
   </div>
 </section>
+
+<!-- 7. Oferta -->
 </template>

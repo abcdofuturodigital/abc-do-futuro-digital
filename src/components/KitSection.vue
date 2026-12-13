@@ -56,4 +56,6 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
     </div>
   </div>
 </section>
+
+<!-- 4. Páginas reais -->
 </template>

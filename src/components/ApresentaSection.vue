@@ -24,4 +24,6 @@ import ProfBia from '../assets/prof-bia.js'
     </div>
   </div>
 </section>
+
+<!-- 3. O que está incluído -->
 </template>

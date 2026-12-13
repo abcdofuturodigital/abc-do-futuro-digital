@@ -9,7 +9,6 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
 <template>
 <header class="hero">
   <div class="wrap">
-    <div class="brand"><span class="abc"><span>A</span><span>B</span><span>C</span></span> ABC do Futuro Digital</div>
     <div class="hero-grid">
       <div>
         <h1>Alfabetização <span class="hl">nas férias!</span></h1>
@@ -49,4 +48,6 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
     </div>
   </div>
 </header>
+
+<!-- 2. Apresentação do kit -->
 </template>

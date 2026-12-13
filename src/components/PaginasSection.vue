@@ -51,4 +51,6 @@ import PaginaColorirPavao from '../assets/pagina-colorir-pavao.js'
     </div>
   </div>
 </section>
+
+<!-- 5. Benefícios -->
 </template>

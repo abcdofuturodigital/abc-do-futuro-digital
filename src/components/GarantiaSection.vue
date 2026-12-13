@@ -10,4 +10,6 @@
     </div>
   </div>
 </section>
+
+<!-- 9. FAQ -->
 </template>
