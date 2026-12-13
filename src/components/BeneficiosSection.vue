@@ -8,10 +8,10 @@
         <h3>Para mães, pais e responsáveis</h3>
         <p>Você não precisa ser professor: a ordem já vem pronta e cada página se explica sozinha.</p>
         <ul class="checklist">
-          <li>Mantém a prática nas férias, sem montar atividade nenhuma</li>
+          <li>Mantém a prática ao longo do ano, sem precisar preparar atividades</li>
           <li>No ritmo da criança, um passo de cada vez</li>
           <li>Imprime só a página do dia</li>
-          <li>Livro de colorir para os momentos de diversão</li>
+          <li>Livro de colorir para momentos leves de diversão</li>
         </ul>
       </div>
       <div class="benef-card">
@@ -27,6 +27,4 @@
     </div>
   </div>
 </section>
-
-<!-- 6. Formato PDF e impressão -->
 </template>

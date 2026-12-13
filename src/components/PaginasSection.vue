@@ -51,6 +51,4 @@ import PaginaColorirVaca from '../assets/pagina-colorir-vaca.js'
     </div>
   </div>
 </section>
-
-<!-- 5. Benefícios -->
 </template>
