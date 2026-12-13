@@ -34,7 +34,7 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
         <div class="kit-body">
           <span class="tag">Passo 3</span>
           <h3>Sílabas Simples</h3>
-          <p>Famílias silábicas uma a uma: formar sílabas, montar palavras e ler pequenos textos.</p>
+          <p>Famílias silábicas uma a uma: formar sílabas, montar palavras e ler pequenos textos. Gabarito incluído.</p>
         </div>
       </article>
       <article class="kit-card">
@@ -42,7 +42,7 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
         <div class="kit-body">
           <span class="tag tag-bonus">Bônus incluído</span>
           <h3>Sílabas Complexas</h3>
-          <p>CH, LH, NH, BR e os outros encontros das palavras de verdade, com atividades de leitura e escrita.</p>
+          <p>CH, LH, NH, BR e os outros encontros das palavras de verdade, com atividades de leitura e escrita. Gabarito incluído.</p>
         </div>
       </article>
       <article class="kit-card">

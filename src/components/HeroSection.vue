@@ -11,7 +11,7 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <h1>Kit <span class="hl">Alfabetização</span></h1>
+        <h1><span class="kit-word">Kit</span><span class="hl">Alfabetização</span><span class="gab">+ Gabarito</span></h1>
         <p class="sub">Atividades prontas para imprimir e apoiar a alfabetização em casa ou na escola.</p>
         <div class="hero-badges">
           <div class="pill pill-green"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg><span>Acesso imediato</span></div>
