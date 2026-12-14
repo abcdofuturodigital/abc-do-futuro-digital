@@ -1,25 +1,25 @@
 <script setup>
 import HeroSection from '../components/sections/HeroSection.vue'
 import KitSection from '../components/sections/KitSection.vue'
-import PaginasSection from '../components/sections/PaginasSection.vue'
-import FormatoSection from '../components/sections/FormatoSection.vue'
-import OfertaSection from '../components/sections/OfertaSection.vue'
-import GarantiaSection from '../components/sections/GarantiaSection.vue'
+import PreviewGallerySection from '../components/sections/PreviewGallerySection.vue'
+import HowItWorksSection from '../components/sections/HowItWorksSection.vue'
+import OfferSection from '../components/sections/OfferSection.vue'
+import GuaranteeSection from '../components/sections/GuaranteeSection.vue'
 import FaqSection from '../components/sections/FaqSection.vue'
-import RodapeSection from '../components/sections/RodapeSection.vue'
-import CtaFixo from '../components/sections/CtaFixo.vue'
+import SiteFooter from '../components/sections/SiteFooter.vue'
+import StickyPurchaseBar from '../components/sections/StickyPurchaseBar.vue'
 </script>
 
 <template>
   <main>
     <HeroSection />
     <KitSection />
-    <PaginasSection />
-    <FormatoSection />
-    <OfertaSection />
-    <GarantiaSection />
+    <PreviewGallerySection />
+    <HowItWorksSection />
+    <OfferSection />
+    <GuaranteeSection />
     <FaqSection />
-    <RodapeSection />
-    <CtaFixo />
+    <SiteFooter />
+    <StickyPurchaseBar />
   </main>
 </template>
