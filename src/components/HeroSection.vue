@@ -10,10 +10,21 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
 <header class="hero">
   <div class="wrap">
     <div class="hero-grid">
+      <div class="hero-left">
       <div class="hero-copy">
         <h1><span class="kit-word">Kit</span><span class="hl">Alfabetização</span></h1>
         <p class="sub">+200 páginas de atividades e gabaritos, prontas para imprimir e apoiar a alfabetização em casa ou na escola.</p>
       </div>
+      <div class="hero-buy">
+        <div class="price-row">
+          <div class="price">R$ 29,90</div>
+          <div class="price-note">3 cadernos + 2 bônus · pagamento único</div>
+        </div>
+        <a class="cta" href="https://pay.hotmart.com/G108080766B?checkoutMode=10&amp;bid=1792293294853">QUERO MEU KIT AGORA</a>
+        <p class="cta-note">Pagamento pela Hotmart · garantia de 7 dias</p>
+      </div>
+      </div>
+      <div class="hero-right">
       <div class="gallery" aria-label="Capas dos materiais do kit">
         <div class="gallery-row">
           <figure><img :src="CapaCoordenacaoMotora" alt="Capa do Caderno de Coordenação Motora" fetchpriority="high"><figcaption>Coordenação Motora</figcaption></figure>
@@ -31,13 +42,6 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
         <div class="pill pill-orange"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7.5 9 6 9-6"/></svg><span>PDF no seu e-mail</span></div>
         <div class="pill pill-yellow"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg><span>Pronto para imprimir</span></div>
       </div>
-      <div class="hero-buy">
-        <div class="price-row">
-          <div class="price">R$ 29,90</div>
-          <div class="price-note">3 cadernos + 2 bônus · pagamento único</div>
-        </div>
-        <a class="cta" href="https://pay.hotmart.com/G108080766B?checkoutMode=10&amp;bid=1792293294853">QUERO MEU KIT AGORA</a>
-        <p class="cta-note">Pagamento pela Hotmart · garantia de 7 dias</p>
       </div>
     </div>
   </div>
