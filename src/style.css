@@ -1,4 +1,3 @@
-
 :root{
   color-scheme: light;
   --navy:#0B2E5F; --navy-soft:#E3ECFA;
@@ -6,7 +5,7 @@
   --orange-soft:#FFEADB; --orange-text:#B84A06;
   --gold:#F5B82E;
   --cream:#FFF9ED; --white:#FFFFFF;
-  --ink:#22304A; --muted:#4C5B73;
+  --ink:#000000; --muted:#000000;
   --line:#E9DFC9; --radius:18px;
   --shadow:0 8px 22px rgba(11,46,95,.12);
 }
@@ -79,24 +78,13 @@ h2{font-size:clamp(1.75rem,5vw,2.15rem);margin:12px 0 8px}
 .page{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:10px}
 .page img{border-radius:8px;width:100%}
 .page figcaption{font-weight:800;font-size:.92rem;padding:10px 4px 4px;color:var(--navy)}
-.page figcaption span{display:block;font-weight:600;color:var(--muted);font-size:.86rem}
 
-/* 5. Benefícios — creme, cards brancos */
-.beneficios{background:var(--cream)}
-.beneficios .kicker{background:var(--orange-soft);color:var(--orange-text)}
-.benef-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
-.benef-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px;height:100%;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(11,46,95,.07)}
-.benef-card .checklist{margin-top:auto}
-.benef-card h3{font-size:1.28rem;margin-bottom:8px}
-.benef-card>p{color:var(--muted);font-weight:600;margin-bottom:12px}
-
-/* 6. PDF e impressão — branco */
-.formato{background:var(--white)}
+/* 6. Como funciona — creme */
+.formato{background:var(--cream)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
-.step{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .step .num{font-size:1.05rem;font-weight:800;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;margin-bottom:13px}
-.step h3{font-size:1.12rem;margin-bottom:5px}
-.step p{color:var(--muted);font-weight:600;font-size:.96rem}
+.step h3{font-size:1.12rem}
 
 /* 7. Oferta — card claro em destaque sobre branco */
 .oferta-sec{background:var(--white)}
@@ -115,14 +103,10 @@ h2{font-size:clamp(1.75rem,5vw,2.15rem);margin:12px 0 8px}
 .offer-side .cta-note{color:var(--muted)}
 
 /* 8. Garantia — creme */
-.garantia{background:var(--cream)}
-.garantia-card{max-width:800px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:32px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
-.garantia-seal{width:118px;height:118px;border-radius:50%;background:var(--navy);border:4px solid var(--orange);color:#fff;display:grid;place-items:center;text-align:center;flex:none}
+.garantia{background:var(--cream);text-align:center}
+.garantia-seal{margin:0 auto;width:140px;height:140px;border-radius:50%;background:var(--navy);border:4px solid var(--orange);color:#fff;display:grid;place-items:center;text-align:center;flex:none}
 .garantia-seal .big{font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;font-weight:800;font-size:1.9rem;line-height:1.05;color:#fff}
 .garantia-seal .small{font-weight:800;font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:#FFB25E}
-.garantia-card h2{margin-top:0}
-.garantia-card p{color:var(--muted);font-weight:600}
-.garantia-card p strong{color:var(--ink)}
 
 /* 9. FAQ — branco */
 .faq-sec{background:var(--white)}
@@ -163,7 +147,7 @@ footer a{color:var(--orange-text);font-weight:800}
   .hero .cta-note{text-align:center}
   .price{font-size:2.45rem}
   .cta{width:100%}
-  .benef-grid,.offer{grid-template-columns:1fr}
+  .offer{grid-template-columns:1fr}
   .kit-grid{grid-template-columns:1fr;gap:14px}
   .kit-card{flex-direction:row}
   .kit-body h3{min-height:0}
@@ -171,7 +155,6 @@ footer a{color:var(--orange-text);font-weight:800}
   .pages{grid-template-columns:1fr 1fr;gap:12px}
   .steps{grid-template-columns:1fr}
   .offer{padding:26px 18px;gap:22px}
-  .garantia-card{grid-template-columns:1fr;text-align:center;justify-items:center;padding:26px 20px}
   .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:2px solid var(--orange);box-shadow:0 -6px 18px rgba(11,46,95,.12);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));align-items:center;gap:14px}
   .sticky-cta .p{font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;font-weight:800;font-size:1.3rem;line-height:1.05;white-space:nowrap;color:var(--navy)}
   .sticky-cta .p small{display:block;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:.7rem;color:var(--muted);font-weight:700}

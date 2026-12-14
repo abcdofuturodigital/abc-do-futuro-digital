@@ -2,7 +2,6 @@
 import HeroSection from './components/HeroSection.vue'
 import KitSection from './components/KitSection.vue'
 import PaginasSection from './components/PaginasSection.vue'
-import BeneficiosSection from './components/BeneficiosSection.vue'
 import FormatoSection from './components/FormatoSection.vue'
 import OfertaSection from './components/OfertaSection.vue'
 import GarantiaSection from './components/GarantiaSection.vue'
@@ -17,7 +16,6 @@ import CtaFixo from './components/CtaFixo.vue'
     <HeroSection />
     <KitSection />
     <PaginasSection />
-    <BeneficiosSection />
     <FormatoSection />
     <OfertaSection />
     <GarantiaSection />
