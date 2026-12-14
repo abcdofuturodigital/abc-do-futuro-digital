@@ -1,5 +1,5 @@
 <script setup>
-import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.js'
+import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../../config/product.js'
 </script>
 
 <template>

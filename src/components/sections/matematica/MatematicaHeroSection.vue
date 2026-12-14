@@ -1,10 +1,13 @@
 <script setup>
-import CapaCoordenacaoMotora from '../../assets/capa-coordenacao-motora.js'
-import CapaVogais from '../../assets/capa-vogais.js'
-import CapaSilabasSimples from '../../assets/capa-silabas-simples.js'
-import CapaSilabasComplexas from '../../assets/capa-silabas-complexas.js'
-import CapaLivroColorir from '../../assets/capa-livro-colorir.js'
-import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.js'
+import MathCover1stGrade from '../../../assets/math-cover-1st-grade.js'
+import MathCover2ndGrade from '../../../assets/math-cover-2nd-grade.js'
+import MathCover3rdGrade from '../../../assets/math-cover-3rd-grade.js'
+import MathCover4thGrade from '../../../assets/math-cover-4th-grade.js'
+import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
+import {
+  MATEMATICA_CHECKOUT_URL,
+  MATEMATICA_PRICE_LABEL
+} from '../../../config/matematica-product.js'
 </script>
 
 <template>
@@ -13,8 +16,8 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
     <div class="hero-grid">
       <div class="hero-left">
       <div class="hero-copy">
-        <h1><span class="kit-word">Kit</span><span class="hl">Alfabetização</span></h1>
-        <p class="sub">+200 páginas de atividades e gabaritos, prontas para imprimir e apoiar a alfabetização em casa ou na escola.</p>
+        <h1><span class="title-top">Atividades de</span><span class="hl">Matemática</span><span class="title-years">1º ao 5º ano</span></h1>
+        <p class="sub">+700 páginas de atividades e gabaritos, prontas para imprimir e apoiar a matemática em casa ou na escola.</p>
       </div>
       <div class="hero-badges">
         <div class="pill pill-green"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg><span>Acesso imediato</span></div>
@@ -24,23 +27,23 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
       </div>
       <div class="hero-buy">
         <div class="price-row">
-          <div class="price">{{ PRODUCT_PRICE_LABEL }}</div>
-          <div class="price-note">3 cadernos + 2 bônus · pagamento único</div>
+          <div class="price">{{ MATEMATICA_PRICE_LABEL }}</div>
+          <div class="price-note">5 cadernos completos · pagamento único</div>
         </div>
-        <a class="cta" :href="HOTMART_CHECKOUT_URL">QUERO MEU KIT AGORA</a>
+        <a class="cta" :href="MATEMATICA_CHECKOUT_URL">QUERO MEU MATERIAL AGORA</a>
         <p class="cta-note">Pagamento pela Hotmart · garantia de 7 dias</p>
       </div>
       </div>
       <div class="hero-right">
-      <div class="gallery" aria-label="Capas dos materiais do kit">
+      <div class="gallery" aria-label="Capas dos cadernos de Matemática do 1º ao 5º ano">
         <div class="gallery-row">
-          <figure><img :src="CapaCoordenacaoMotora" alt="Capa do Caderno de Coordenação Motora" fetchpriority="high"><figcaption>Coordenação Motora</figcaption></figure>
-          <figure><img :src="CapaVogais" alt="Capa do Caderno das Vogais, com as letras A, E, I, O, U"><figcaption>Caderno das Vogais</figcaption></figure>
-          <figure><img :src="CapaSilabasSimples" alt="Capa do Caderno de Sílabas Simples"><figcaption>Sílabas Simples</figcaption></figure>
+          <figure><img :src="MathCover1stGrade" alt="Capa do caderno Atividades de Matemática 1º ano" fetchpriority="high"><figcaption>Matemática 1º ano</figcaption></figure>
+          <figure><img :src="MathCover2ndGrade" alt="Capa do caderno Atividades de Matemática 2º ano"><figcaption>Matemática 2º ano</figcaption></figure>
+          <figure><img :src="MathCover3rdGrade" alt="Capa do caderno Atividades de Matemática 3º ano"><figcaption>Matemática 3º ano</figcaption></figure>
         </div>
-        <div class="gallery-row-bonus">
-          <figure class="bonus-navy"><span class="bonus-flag">BÔNUS</span><img :src="CapaSilabasComplexas" alt="Capa do Caderno de Sílabas Complexas, bônus do kit"><figcaption>Sílabas Complexas</figcaption></figure>
-          <figure class="bonus-orange"><span class="bonus-flag">BÔNUS</span><img :src="CapaLivroColorir" alt="Capa do Livro de Colorir Animais da Fazenda, bônus do kit"><figcaption>Livro de Colorir</figcaption></figure>
+        <div class="gallery-row-secondary">
+          <figure><img :src="MathCover4thGrade" alt="Capa do caderno Atividades de Matemática 4º ano"><figcaption>Matemática 4º ano</figcaption></figure>
+          <figure><img :src="MathCover5thGrade" alt="Capa do caderno Atividades de Matemática 5º ano"><figcaption>Matemática 5º ano</figcaption></figure>
         </div>
       </div>
       </div>
@@ -90,7 +93,13 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
   color:var(--orange);
   display:block
 }
-.hero h1 .kit-word {
+.hero h1 .title-top {
+  display:block;
+  font-size:.58em;
+  color:var(--navy);
+  letter-spacing:.05em
+}
+.hero h1 .title-years {
   display:block;
   font-size:.58em;
   color:var(--navy);
@@ -118,13 +127,13 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
   grid-template-columns:repeat(3,1fr);
   gap:14px
 }
-.gallery-row-bonus {
+.gallery-row-secondary {
   display:flex;
   justify-content:center;
   gap:14px;
   margin-top:26px
 }
-.gallery-row-bonus figure {
+.gallery-row-secondary figure {
   width:calc((100% - 28px)/3)
 }
 .gallery figure {
@@ -139,12 +148,6 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
   border:3px solid #fff;
   box-shadow:0 8px 18px rgba(11,46,95,.18)
 }
-.gallery .bonus-navy img {
-  border-color:var(--navy)
-}
-.gallery .bonus-orange img {
-  border-color:var(--orange)
-}
 .gallery figcaption {
   font-size:.82rem;
   font-weight:800;
@@ -155,22 +158,6 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
   display:flex;
   align-items:flex-start;
   justify-content:center
-}
-.gallery .bonus-flag {
-  position:absolute;
-  top:-11px;
-  left:50%;
-  transform:translateX(-50%);
-  z-index:2;
-  white-space:nowrap;
-  background:var(--orange);
-  color:#fff;
-  font-size:.7rem;
-  font-weight:800;
-  letter-spacing:.06em;
-  padding:3px 10px;
-  border-radius:999px;
-  box-shadow:0 4px 10px rgba(11,46,95,.25)
 }
 .hero-badges {
   grid-area:badges;
@@ -264,11 +251,11 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
   .gallery-row {
     gap:9px
   }
-  .gallery-row-bonus {
+  .gallery-row-secondary {
     gap:9px;
     margin-top:22px
   }
-  .gallery-row-bonus figure {
+  .gallery-row-secondary figure {
     width:calc((100% - 18px)/3)
   }
   .gallery figcaption {
