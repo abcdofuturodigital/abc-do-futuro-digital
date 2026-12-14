@@ -11,8 +11,8 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <h1><span class="kit-word">Kit</span><span class="hl">Alfabetização</span><span class="gab">+ Gabarito</span></h1>
-        <p class="sub">Mais de 200 páginas de atividades prontas para imprimir e apoiar a alfabetização em casa ou na escola.</p>
+        <h1><span class="kit-word">Kit</span><span class="hl">Alfabetização</span></h1>
+        <p class="sub">+200 páginas de atividades e gabaritos, prontas para imprimir e apoiar a alfabetização em casa ou na escola.</p>
         <div class="hero-badges">
           <div class="pill pill-green"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg><span>Acesso imediato</span></div>
           <div class="pill pill-blue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6c-1.5-1.6-4-2-7-2v14c3 0 5.5.4 7 2 1.5-1.6 4-2 7-2V4c-3 0-5.5.4-7 2Z"/><path d="M12 6v14"/></svg><span>Alinhado à BNCC</span></div>
