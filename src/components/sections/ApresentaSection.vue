@@ -1,5 +1,5 @@
 <script setup>
-import ProfBia from '../assets/prof-bia.js'
+import ProfBia from '../../assets/prof-bia.js'
 </script>
 
 <template>
