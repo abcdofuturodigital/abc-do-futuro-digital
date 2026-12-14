@@ -53,5 +53,53 @@ import PaginaColorirVaca from '../../assets/pagina-colorir-vaca.js'
 </template>
 
 <style scoped>
-.dentro{background:var(--white)}.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.page{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:10px}.page img{border-radius:8px;width:100%}.page figcaption{font-weight:800;font-size:.92rem;padding:10px 4px 4px;color:var(--navy)}@media(max-width:860px){.pages{grid-template-columns:1fr 1fr;gap:12px}}@media(min-width:861px){.pages{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}.page{flex:0 1 calc((100% - 32px)/3);padding:12px}.page img{width:100%;aspect-ratio:509/720;object-fit:cover;object-position:top center}}
+.dentro {
+  background:var(--white)
+}
+.pages {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:26px
+}
+.page {
+  background:var(--cream);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:10px
+}
+.page img {
+  border-radius:8px;
+  width:100%
+}
+.page figcaption {
+  font-weight:800;
+  font-size:.92rem;
+  padding:10px 4px 4px;
+  color:var(--navy)
+}
+@media(max-width:860px) {
+  .pages {
+    grid-template-columns:1fr 1fr;
+    gap:12px
+  }
+}
+@media(min-width:861px) {
+  .pages {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px
+  }
+  .page {
+    flex:0 1 calc((100% - 32px)/3);
+    padding:12px
+  }
+  .page img {
+    width:100%;
+    aspect-ratio:509/720;
+    object-fit:cover;
+    object-position:top center
+  }
+}
 </style>

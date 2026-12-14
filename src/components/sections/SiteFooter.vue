@@ -6,5 +6,22 @@
 </template>
 
 <style scoped>
-footer{background:var(--white);border-top:1px solid var(--line);padding:26px 0 110px;text-align:center;color:var(--muted);font-weight:600;font-size:.92rem}footer a{color:var(--orange-text);font-weight:800}@media(min-width:861px){footer{padding-bottom:34px}}
+footer {
+  background:var(--white);
+  border-top:1px solid var(--line);
+  padding:26px 0 110px;
+  text-align:center;
+  color:var(--muted);
+  font-weight:600;
+  font-size:.92rem
+}
+footer a {
+  color:var(--orange-text);
+  font-weight:800
+}
+@media(min-width:861px) {
+  footer {
+    padding-bottom:34px
+  }
+}
 </style>
