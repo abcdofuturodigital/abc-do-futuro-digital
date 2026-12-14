@@ -1,16 +1,16 @@
 <script setup>
-import PaginaCoordenacaoTracos from '../assets/pagina-coordenacao-tracos.js'
-import PaginaVogalTracado from '../assets/pagina-vogal-tracado.js'
-import PaginaVogaisQuebraCabeca from '../assets/pagina-vogais-quebra-cabeca.js'
-import PaginaSilabasFamiliaC from '../assets/pagina-silabas-familia-c.js'
-import PaginaLeituraGatoPato from '../assets/pagina-leitura-gato-pato.js'
-import PaginaComplexasCCh from '../assets/pagina-complexas-c-ch.js'
-import PaginaColorirCavalo from '../assets/pagina-colorir-cavalo.js'
-import PaginaColorirVaca from '../assets/pagina-colorir-vaca.js'
+import PaginaCoordenacaoTracos from '../../../assets/pagina-coordenacao-tracos.js'
+import PaginaVogalTracado from '../../../assets/pagina-vogal-tracado.js'
+import PaginaVogaisQuebraCabeca from '../../../assets/pagina-vogais-quebra-cabeca.js'
+import PaginaSilabasFamiliaC from '../../../assets/pagina-silabas-familia-c.js'
+import PaginaLeituraGatoPato from '../../../assets/pagina-leitura-gato-pato.js'
+import PaginaComplexasCCh from '../../../assets/pagina-complexas-c-ch.js'
+import PaginaColorirCavalo from '../../../assets/pagina-colorir-cavalo.js'
+import PaginaColorirVaca from '../../../assets/pagina-colorir-vaca.js'
 </script>
 
 <template>
-<section class="dentro">
+<section class="preview-section">
   <div class="wrap">
     <span class="kicker">Por dentro do material</span>
     <h2>Páginas reais, do jeito que chegam para você</h2>
@@ -51,3 +51,55 @@ import PaginaColorirVaca from '../assets/pagina-colorir-vaca.js'
   </div>
 </section>
 </template>
+
+<style scoped>
+.preview-section {
+  background:var(--white)
+}
+.pages {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:26px
+}
+.page {
+  background:var(--cream);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:10px
+}
+.page img {
+  border-radius:8px;
+  width:100%
+}
+.page figcaption {
+  font-weight:800;
+  font-size:.92rem;
+  padding:10px 4px 4px;
+  color:var(--navy)
+}
+@media(max-width:860px) {
+  .pages {
+    grid-template-columns:1fr 1fr;
+    gap:12px
+  }
+}
+@media(min-width:861px) {
+  .pages {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px
+  }
+  .page {
+    flex:0 1 calc((100% - 32px)/3);
+    padding:12px
+  }
+  .page img {
+    width:100%;
+    aspect-ratio:509/720;
+    object-fit:cover;
+    object-position:top center
+  }
+}
+</style>
