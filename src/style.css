@@ -164,6 +164,11 @@ footer a{color:var(--orange-text);font-weight:800}
   .sticky-cta .cta{flex:1;width:auto;padding:13px 14px;font-size:1.02rem;min-height:54px;box-shadow:none}
 }
 @media (min-width:861px){
+  /* Alinhamento desktop: conteúdo interno de todas as seções abaixo do hero
+     no mesmo eixo do hero (max-width 1180px, mesmo padding lateral, centralizado).
+     Fundos das seções seguem full-width; larguras internas de leitura
+     (.lead, .faq, textos da chamada final) ficam como estão, dentro do eixo. */
+  section .wrap,footer .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
   /* Hero desktop (referência do Ivan): esquerda título/descrição/selos 2×2/preço/botão,
      direita só o card da galeria com as 5 capas. Mobile (≤860px) não muda:
      lá .hero-left/.hero-right são display:contents e as áreas empilham
