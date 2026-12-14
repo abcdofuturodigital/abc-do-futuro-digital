@@ -3,7 +3,7 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
 </script>
 
 <template>
-<section class="oferta-sec">
+<section class="offer-section">
   <div class="wrap">
     <div class="offer">
       <div>
@@ -34,7 +34,7 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.
 </template>
 
 <style scoped>
-.oferta-sec {
+.offer-section {
   background:var(--white)
 }
 .offer {

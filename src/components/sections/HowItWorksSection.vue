@@ -1,18 +1,18 @@
 <template>
-<section class="formato">
+<section class="how-it-works">
   <div class="wrap">
     <h2>Como funciona</h2>
     <div class="steps">
       <div class="step">
-        <div class="num">1</div>
+        <div class="step-number">1</div>
         <h3>Faça sua compra</h3>
       </div>
       <div class="step">
-        <div class="num">2</div>
+        <div class="step-number">2</div>
         <h3>Receba os PDFs por e-mail</h3>
       </div>
       <div class="step">
-        <div class="num">3</div>
+        <div class="step-number">3</div>
         <h3>Baixe, imprima e comece</h3>
       </div>
     </div>
@@ -21,7 +21,7 @@
 </template>
 
 <style scoped>
-.formato {
+.how-it-works {
   background:var(--cream)
 }
 .steps {
@@ -36,7 +36,7 @@
   border-radius:var(--radius);
   padding:24px
 }
-.step .num {
+.step .step-number {
   font-size:1.05rem;
   font-weight:800;
   width:42px;
@@ -70,7 +70,7 @@
     text-align:center;
     padding:22px 24px
   }
-  .step .num {
+  .step .step-number {
     margin-bottom:10px
   }
 }

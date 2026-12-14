@@ -4,7 +4,7 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL, PRODUCT_CONTENT_LABEL } from
 
 <template>
   <div class="sticky-cta">
-    <div class="p">{{ PRODUCT_PRICE_LABEL }}<small>{{ PRODUCT_CONTENT_LABEL }}</small></div>
+    <div class="purchase-info">{{ PRODUCT_PRICE_LABEL }}<small>{{ PRODUCT_CONTENT_LABEL }}</small></div>
     <a class="cta" :href="HOTMART_CHECKOUT_URL">COMPRAR AGORA</a>
   </div>
 </template>
@@ -28,7 +28,7 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL, PRODUCT_CONTENT_LABEL } from
     align-items:center;
     gap:14px
   }
-  .sticky-cta .p {
+  .sticky-cta .purchase-info {
     font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;
     font-weight:800;
     font-size:1.3rem;
@@ -36,7 +36,7 @@ import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL, PRODUCT_CONTENT_LABEL } from
     white-space:nowrap;
     color:var(--navy)
   }
-  .sticky-cta .p small {
+  .sticky-cta .purchase-info small {
     display:block;
     font-family:"Plus Jakarta Sans",system-ui,sans-serif;
     font-size:.7rem;

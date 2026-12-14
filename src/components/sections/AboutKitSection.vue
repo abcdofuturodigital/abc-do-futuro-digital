@@ -3,8 +3,8 @@ import ProfBia from '../../assets/prof-bia.js'
 </script>
 
 <template>
-<section class="apresenta">
-  <div class="wrap apresenta-grid">
+<section class="about-kit">
+  <div class="wrap about-kit-grid">
     <div>
       <span class="kicker">O kit</span>
       <h2>Prática organizada, na ordem certa</h2>

@@ -1,17 +1,17 @@
 <template>
-<section class="garantia">
+<section class="guarantee">
   <div class="wrap">
-    <div class="garantia-seal"><div><div class="small">Garantia de</div><div class="big">7 dias</div></div></div>
+    <div class="guarantee-seal"><div><div class="guarantee-label">Garantia de</div><div class="guarantee-value">7 dias</div></div></div>
   </div>
 </section>
 </template>
 
 <style scoped>
-.garantia {
+.guarantee {
   background:var(--cream);
   text-align:center
 }
-.garantia-seal {
+.guarantee-seal {
   margin:0 auto;
   width:140px;
   height:140px;
@@ -24,14 +24,14 @@
   text-align:center;
   flex:none
 }
-.garantia-seal .big {
+.guarantee-seal .guarantee-value {
   font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;
   font-weight:800;
   font-size:1.9rem;
   line-height:1.05;
   color:#fff
 }
-.garantia-seal .small {
+.guarantee-seal .guarantee-label {
   font-weight:800;
   font-size:.76rem;
   text-transform:uppercase;
@@ -39,7 +39,7 @@
   color:#FFB25E
 }
 @media(min-width:861px) {
-  .garantia {
+  .guarantee {
     padding:30px 0
   }
 }

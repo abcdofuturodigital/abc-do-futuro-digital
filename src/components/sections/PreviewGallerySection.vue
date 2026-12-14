@@ -10,7 +10,7 @@ import PaginaColorirVaca from '../../assets/pagina-colorir-vaca.js'
 </script>
 
 <template>
-<section class="dentro">
+<section class="preview-section">
   <div class="wrap">
     <span class="kicker">Por dentro do material</span>
     <h2>Páginas reais, do jeito que chegam para você</h2>
@@ -53,7 +53,7 @@ import PaginaColorirVaca from '../../assets/pagina-colorir-vaca.js'
 </template>
 
 <style scoped>
-.dentro {
+.preview-section {
   background:var(--white)
 }
 .pages {
