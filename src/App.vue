@@ -1,9 +1,13 @@
 <script setup>
 import HomePage from './pages/HomePage.vue'
+import MatematicaPage from './pages/MatematicaPage.vue'
+
+const isMatematicaPage = window.location.pathname.includes('matematica')
 </script>
 
 <template>
-  <HomePage />
+  <MatematicaPage v-if="isMatematicaPage" />
+  <HomePage v-else />
 </template>
 
 <style>
