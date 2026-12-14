@@ -1,63 +1,70 @@
 # Kit Alfabetização — ABC do Futuro Digital
 
-Página de vendas do **Kit Alfabetização** (Coordenação Motora → Vogais → Sílabas Simples + bônus Sílabas Complexas, R$ 29,90), construída com **Vue 3 + Vite**.
+Landing page do Kit Alfabetização, desenvolvida com Vue 3 e Vite.
 
-## Como rodar no seu computador
+## Requisitos
 
-Pré-requisito: [Node.js](https://nodejs.org) instalado (versão 18 ou superior).
+- Node.js 18 ou superior
+- npm
 
-```bash
-npm install     # instala as dependências (só na primeira vez)
-npm run dev     # abre a página em modo de desenvolvimento (http://localhost:5173)
-```
-
-## Como gerar a versão final
+## Desenvolvimento
 
 ```bash
-npm run build   # gera a pasta dist/ com a página pronta
+npm install
+npm run dev
 ```
 
-## Como publicar na Hostinger
+## Build de produção
 
-1. Rode `npm run build` — isso cria a pasta **`dist/`**.
-2. No hPanel da Hostinger, abra o **Gerenciador de Arquivos** do domínio `abcdofuturodigital.com.br`.
-3. Entre em `public_html` e crie (se ainda não existir) a pasta **`kit-alfabetizacao`**.
-4. Envie **todo o conteúdo de dentro da `dist/`** (o `index.html` e a pasta `assets/`) para dentro de `public_html/kit-alfabetizacao/` — não envie a pasta `dist` em si, e sim o que está dentro dela.
-5. Ative o **SSL gratuito** no painel do site, se ainda não estiver ativo.
-6. Acesse `https://abcdofuturodigital.com.br/kit-alfabetizacao/` e confira se a página abre e se o botão leva ao checkout da Hotmart.
-
-> O projeto já está configurado com `base: './'` no `vite.config.js`, então a página funciona dentro de subpasta sem precisar ajustar caminhos.
-
-## Estrutura do projeto
-
-```
-kit-alfabetizacao-vue/
-├── index.html              # título, fontes e meta description
-├── package.json
-├── vite.config.js
-└── src/
-    ├── main.js             # ponto de entrada
-    ├── App.vue             # monta as seções da página
-    ├── style.css           # estilos de toda a página
-    ├── assets/             # capas, páginas reais e Prof. Bia
-    └── components/
-        ├── HeroSection.vue       # topo: título, preço e capas
-        ├── DorSection.vue        # dores de pais e professoras
-        ├── KitSection.vue        # os 3 cadernos + bônus
-        ├── PaginasSection.vue    # galeria de páginas reais
-        ├── ParaQuemSection.vue
-        ├── RecebeSection.vue     # como recebe (e-mail)
-        ├── OfertaSection.vue     # oferta + WhatsApp
-        ├── GarantiaSection.vue   # garantia de 7 dias
-        ├── FaqSection.vue        # perguntas frequentes
-        ├── FinalSection.vue      # chamada final
-        ├── RodapeSection.vue
-        └── CtaFixo.vue           # botão fixo no celular
+```bash
+npm run build
+npm run preview
 ```
 
-## Para editar
+O comando `npm run build` gera a versão de produção na pasta `dist/`.
 
-- **Textos**: edite o componente da seção correspondente em `src/components/`.
-- **Preço e links** (Hotmart/WhatsApp): aparecem em `HeroSection.vue`, `OfertaSection.vue`, `FinalSection.vue` e `CtaFixo.vue`.
-- **Imagens**: substitua os arquivos em `src/assets/` mantendo os mesmos nomes.
-- Depois de qualquer edição, rode `npm run build` de novo e reenvie o conteúdo da `dist/` para a Hostinger.
+## Publicação na Hostinger
+
+1. Execute `npm run build`.
+2. No hPanel, abra o Gerenciador de Arquivos do domínio `abcdofuturodigital.com.br`.
+3. Entre em `public_html/kit-alfabetizacao` (crie a pasta se necessário).
+4. Envie o conteúdo de dentro da pasta `dist/` para essa pasta.
+5. Confira a página em `https://abcdofuturodigital.com.br/kit-alfabetizacao/` e teste os links de compra.
+
+O projeto usa `base: './'` no Vite para permitir publicação em subpasta.
+
+## Estrutura
+
+```
+src/
+├── assets/                 # Imagens e módulos JS que fornecem as imagens
+│   └── styles/
+│       └── main.css        # Estilos globais e das seções
+├── components/
+│   └── sections/           # Componentes de cada seção da landing page
+├── config/
+│   └── product.js          # Preço e URL centralizados do checkout
+├── pages/
+│   └── HomePage.vue        # Composição e ordem das seções da página inicial
+├── App.vue                 # Componente raiz
+└── main.js                 # Inicialização do Vue e importação dos estilos
+```
+
+## Organização e decisões
+
+- Cada seção da landing page permanece em seu próprio componente dentro de `src/components/sections/`.
+- `src/pages/HomePage.vue` define a ordem em que as seções aparecem.
+- Preço e URL do checkout ficam centralizados em `src/config/product.js`, evitando divergências entre os botões.
+- Os módulos de imagem em `src/assets/` foram preservados.
+- Componentes que ainda não aparecem na página principal também foram preservados. Eles podem ser reaproveitados sem precisar recuperar versões antigas.
+- O projeto possui uma única página. Por isso, não foi adicionada uma biblioteca de roteamento desnecessária. Quando houver outras páginas com URLs próprias, será possível introduzir o Vue Router.
+
+## Manutenção
+
+- **Textos e conteúdo:** edite o componente correspondente em `src/components/sections/`.
+- **Ordem das seções:** edite `src/pages/HomePage.vue`.
+- **Preço e checkout:** edite `src/config/product.js`.
+- **Estilos:** edite `src/assets/styles/main.css`.
+- **Imagens:** mantenha os módulos existentes em `src/assets/` ou substitua-os preservando os nomes e o formato de exportação.
+
+Depois de qualquer alteração, execute `npm run build` antes de publicar novamente.

@@ -1,9 +1,10 @@
 <script setup>
-import CapaCoordenacaoMotora from '../assets/capa-coordenacao-motora.js'
-import CapaVogais from '../assets/capa-vogais.js'
-import CapaSilabasSimples from '../assets/capa-silabas-simples.js'
-import CapaSilabasComplexas from '../assets/capa-silabas-complexas.js'
-import CapaLivroColorir from '../assets/capa-livro-colorir.js'
+import CapaCoordenacaoMotora from '../../assets/capa-coordenacao-motora.js'
+import CapaVogais from '../../assets/capa-vogais.js'
+import CapaSilabasSimples from '../../assets/capa-silabas-simples.js'
+import CapaSilabasComplexas from '../../assets/capa-silabas-complexas.js'
+import CapaLivroColorir from '../../assets/capa-livro-colorir.js'
+import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.js'
 </script>
 
 <template>
@@ -23,10 +24,10 @@ import CapaLivroColorir from '../assets/capa-livro-colorir.js'
       </div>
       <div class="hero-buy">
         <div class="price-row">
-          <div class="price">R$ 29,90</div>
+          <div class="price">{{ PRODUCT_PRICE_LABEL }}</div>
           <div class="price-note">3 cadernos + 2 bônus · pagamento único</div>
         </div>
-        <a class="cta" href="https://pay.hotmart.com/G108080766B?checkoutMode=10&amp;bid=1792293294853">QUERO MEU KIT AGORA</a>
+        <a class="cta" :href="HOTMART_CHECKOUT_URL">QUERO MEU KIT AGORA</a>
         <p class="cta-note">Pagamento pela Hotmart · garantia de 7 dias</p>
       </div>
       </div>

@@ -1,3 +1,7 @@
+<script setup>
+import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.js'
+</script>
+
 <template>
 <section class="oferta-sec">
   <div class="wrap">
@@ -19,9 +23,9 @@
       </div>
       <div class="offer-side">
         <div class="offer-badge">3 CADERNOS + 2 BÔNUS</div>
-        <div class="price">R$ 29,90</div>
+        <div class="price">{{ PRODUCT_PRICE_LABEL }}</div>
         <div class="price-note">pagamento único · sem mensalidade</div>
-        <a class="cta" href="https://pay.hotmart.com/G108080766B?checkoutMode=10&amp;bid=1792293294853">QUERO MEU KIT AGORA</a>
+        <a class="cta" :href="HOTMART_CHECKOUT_URL">QUERO MEU KIT AGORA</a>
         <p class="cta-note">PDF no seu e-mail após a confirmação</p>
       </div>
     </div>
