@@ -1,13 +1,13 @@
 <script setup>
-import MatematicaHeroSection from '../components/sections/MatematicaHeroSection.vue'
-import MatematicaIncludedSection from '../components/sections/MatematicaIncludedSection.vue'
-import MatematicaPreviewGallerySection from '../components/sections/MatematicaPreviewGallerySection.vue'
-import MatematicaHowItWorksSection from '../components/sections/MatematicaHowItWorksSection.vue'
-import MatematicaOfferSection from '../components/sections/MatematicaOfferSection.vue'
-import MatematicaGuaranteeSection from '../components/sections/MatematicaGuaranteeSection.vue'
-import MatematicaFaqSection from '../components/sections/MatematicaFaqSection.vue'
-import MatematicaSiteFooter from '../components/sections/MatematicaSiteFooter.vue'
-import MatematicaStickyPurchaseBar from '../components/sections/MatematicaStickyPurchaseBar.vue'
+import MatematicaHeroSection from '../components/sections/matematica/MatematicaHeroSection.vue'
+import MatematicaIncludedSection from '../components/sections/matematica/MatematicaIncludedSection.vue'
+import MatematicaPreviewGallerySection from '../components/sections/matematica/MatematicaPreviewGallerySection.vue'
+import MatematicaHowItWorksSection from '../components/sections/matematica/MatematicaHowItWorksSection.vue'
+import MatematicaOfferSection from '../components/sections/matematica/MatematicaOfferSection.vue'
+import MatematicaGuaranteeSection from '../components/sections/matematica/MatematicaGuaranteeSection.vue'
+import MatematicaFaqSection from '../components/sections/matematica/MatematicaFaqSection.vue'
+import MatematicaSiteFooter from '../components/sections/matematica/MatematicaSiteFooter.vue'
+import MatematicaStickyPurchaseBar from '../components/sections/matematica/MatematicaStickyPurchaseBar.vue'
 </script>
 
 <template>
