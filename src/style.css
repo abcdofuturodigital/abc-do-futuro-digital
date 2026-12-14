@@ -1,4 +1,3 @@
-
 :root{
   color-scheme: light;
   --navy:#0B2E5F; --navy-soft:#E3ECFA;
@@ -122,12 +121,6 @@ details[open] summary::after{content:"–"}
 details p{padding:0 20px 18px;color:var(--muted);font-weight:600}
 details a{color:var(--orange-text);font-weight:800}
 
-/* 10. Última chamada — creme */
-.final{text-align:center;background:var(--cream);color:var(--ink)}
-.final h2{max-width:760px;margin-left:auto;margin-right:auto}
-.final p{color:var(--muted);font-weight:600;max-width:660px;margin:0 auto 22px}
-.final .cta{max-width:540px;margin:0 auto}
-.final .price-line{font-family:"Baloo 2","Plus Jakarta Sans",sans-serif;font-weight:800;font-size:1.5rem;color:var(--navy);margin-bottom:16px}
 footer{background:var(--white);border-top:1px solid var(--line);padding:26px 0 110px;text-align:center;color:var(--muted);font-weight:600;font-size:.92rem}
 footer a{color:var(--orange-text);font-weight:800}
 .sticky-cta{display:none}
@@ -167,7 +160,7 @@ footer a{color:var(--orange-text);font-weight:800}
   /* Alinhamento desktop: conteúdo interno de todas as seções abaixo do hero
      no mesmo eixo do hero (max-width 1180px, mesmo padding lateral, centralizado).
      Fundos das seções seguem full-width; larguras internas de leitura
-     (.lead, .faq, textos da chamada final) ficam como estão, dentro do eixo. */
+     (.lead, .faq) ficam como estão, dentro do eixo. */
   section .wrap,footer .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
   /* Hero desktop (referência do Ivan): esquerda título/descrição/selos 2×2/preço/botão,
      direita só o card da galeria com as 5 capas. Mobile (≤860px) não muda:
@@ -209,11 +202,6 @@ footer a{color:var(--orange-text);font-weight:800}
   .garantia-seal{margin:0 auto}
   /* FAQ: bloco centralizado em largura confortável de leitura */
   .faq{max-width:880px;margin-left:auto;margin-right:auto}
-  /* Última chamada: título, preço e botão centralizados */
-  .final{text-align:center}
-  .final h2,.final p{margin-left:auto;margin-right:auto}
-  .final .price-line{text-align:center}
-  .final .cta{margin-left:auto;margin-right:auto}
   footer{padding-bottom:34px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}

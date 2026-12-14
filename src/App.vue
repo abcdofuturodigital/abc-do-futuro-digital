@@ -6,7 +6,6 @@ import FormatoSection from './components/FormatoSection.vue'
 import OfertaSection from './components/OfertaSection.vue'
 import GarantiaSection from './components/GarantiaSection.vue'
 import FaqSection from './components/FaqSection.vue'
-import FinalSection from './components/FinalSection.vue'
 import RodapeSection from './components/RodapeSection.vue'
 import CtaFixo from './components/CtaFixo.vue'
 </script>
@@ -20,7 +19,6 @@ import CtaFixo from './components/CtaFixo.vue'
     <OfertaSection />
     <GarantiaSection />
     <FaqSection />
-    <FinalSection />
     <RodapeSection />
     <CtaFixo />
   </main>
