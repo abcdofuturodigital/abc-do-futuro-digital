@@ -5,12 +5,12 @@ import MatematicaPage from '../pages/MatematicaPage.vue'
 
 const routes = [
   {
-    path: '/',
-    name: 'home',
+    path: '/kit-alfabetizacao',
+    name: 'kitalfabetizacao',
     component: HomePage,
   },
   {
-    path: '/matematica',
+    path: '/atividade-matematica',
     name: 'matematica',
     component: MatematicaPage,
   },
