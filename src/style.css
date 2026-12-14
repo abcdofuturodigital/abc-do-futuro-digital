@@ -1,3 +1,4 @@
+
 :root{
   color-scheme: light;
   --navy:#0B2E5F; --navy-soft:#E3ECFA;
@@ -163,21 +164,25 @@ footer a{color:var(--orange-text);font-weight:800}
   .sticky-cta .cta{flex:1;width:auto;padding:13px 14px;font-size:1.02rem;min-height:54px;box-shadow:none}
 }
 @media (min-width:861px){
-  /* Hero desktop: esquerda título/descrição/preço/botão, direita capas + selos 2×2 */
+  /* Hero desktop (referência do Ivan): esquerda título/descrição/selos 2×2/preço/botão,
+     direita só o card da galeria com as 5 capas. Mobile (≤860px) não muda:
+     lá .hero-left/.hero-right são display:contents e as áreas empilham
+     título → descrição → capas → selos → preço → botão. */
   .hero{padding:44px 0 54px;text-align:left}
   .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"left right";column-gap:clamp(32px,4vw,48px);row-gap:0;align-items:center;justify-items:stretch}
-  .hero-left{display:flex;flex-direction:column;align-items:flex-start;gap:28px;grid-area:left;min-width:0}
-  .hero-right{display:flex;flex-direction:column;gap:18px;grid-area:right;min-width:0}
-  .hero h1{font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:14px}
-  .hero .sub{margin:0;max-width:500px;font-size:1.15rem}
-  .hero-buy{max-width:460px}
-  .hero-buy .price{font-size:3rem}
+  .hero-left{display:flex;flex-direction:column;align-items:flex-start;gap:26px;grid-area:left;min-width:0}
+  .hero-right{display:flex;flex-direction:column;grid-area:right;min-width:0}
+  .hero h1{font-size:clamp(2.6rem,4.5vw,3.9rem);margin-bottom:14px}
+  .hero .sub{margin:0;max-width:540px;font-size:1.22rem}
+  .hero-badges{max-width:none;width:100%}
+  .pill{font-size:clamp(.72rem,1.15vw,.95rem);padding:12px;gap:8px;min-height:58px}
+  .pill svg{width:21px;height:21px}
+  .hero-buy{max-width:none;width:100%}
+  .hero-buy .price{font-size:3.3rem}
+  .hero-buy .cta{padding:20px 28px;font-size:1.25rem;min-height:68px}
   .hero .cta-note{text-align:left}
-  .gallery{max-width:none;padding:20px}
+  .gallery{max-width:none;width:100%;padding:20px}
   .gallery figcaption{min-height:1.25em;font-size:.85rem}
-  .hero-badges{max-width:none}
-  .pill{font-size:clamp(.66rem,1.25vw,.92rem);padding:11px 12px;gap:7px}
-  .pill svg{width:20px;height:20px}
   footer{padding-bottom:34px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
