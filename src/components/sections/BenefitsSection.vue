@@ -1,5 +1,5 @@
 <template>
-<section class="beneficios">
+<section class="benefits">
   <div class="wrap">
     <span class="kicker">Para quem é</span>
     <h2>Prático para pais, útil para professores</h2>

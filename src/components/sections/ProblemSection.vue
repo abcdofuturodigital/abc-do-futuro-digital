@@ -1,10 +1,10 @@
 <template>
-<section class="dor">
+<section class="problem">
   <div class="wrap">
     <span class="eyebrow">Você reconhece essa cena?</span>
     <h2>Quando a base falha, todo o resto trava junto</h2>
-    <div class="dor-grid">
-      <div class="dor-card">
+    <div class="problem-grid">
+      <div class="problem-card">
         <h3>Em casa, com seu filho</h3>
         <ul>
           <li>Você perde a noite juntando folha solta da internet, sem ordem nenhuma — e no dia seguinte não sabe qual vem depois</li>
@@ -13,7 +13,7 @@
           <li>Você quer ajudar, mas não sabe por onde começar nem em que ordem ensinar</li>
         </ul>
       </div>
-      <div class="dor-card">
+      <div class="problem-card">
         <h3>Na sala, com sua turma</h3>
         <ul>
           <li>Você monta o reforço juntando atividades de lugares diferentes — e cada uma pede um nível diferente da turma</li>
@@ -23,7 +23,7 @@
         </ul>
       </div>
     </div>
-    <div class="dor-turn"><strong>O problema quase nunca é a criança.</strong> É a falta de uma sequência certa de prática — e é exatamente essa trilha que o Kit Alfabetização entrega pronta: você só imprime a próxima página.</div>
+    <div class="problem-highlight"><strong>O problema quase nunca é a criança.</strong> É a falta de uma sequência certa de prática — e é exatamente essa trilha que o Kit Alfabetização entrega pronta: você só imprime a próxima página.</div>
   </div>
 </section>
 </template>
