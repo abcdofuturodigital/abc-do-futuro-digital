@@ -1,12 +1,12 @@
 <script setup>
-import PaginaCoordenacaoTracos from '../../assets/pagina-coordenacao-tracos.js'
-import PaginaVogalTracado from '../../assets/pagina-vogal-tracado.js'
-import PaginaVogaisQuebraCabeca from '../../assets/pagina-vogais-quebra-cabeca.js'
-import PaginaSilabasFamiliaC from '../../assets/pagina-silabas-familia-c.js'
-import PaginaLeituraGatoPato from '../../assets/pagina-leitura-gato-pato.js'
-import PaginaComplexasCCh from '../../assets/pagina-complexas-c-ch.js'
-import PaginaColorirCavalo from '../../assets/pagina-colorir-cavalo.js'
-import PaginaColorirVaca from '../../assets/pagina-colorir-vaca.js'
+import PaginaCoordenacaoTracos from '../../../assets/pagina-coordenacao-tracos.js'
+import PaginaVogalTracado from '../../../assets/pagina-vogal-tracado.js'
+import PaginaVogaisQuebraCabeca from '../../../assets/pagina-vogais-quebra-cabeca.js'
+import PaginaSilabasFamiliaC from '../../../assets/pagina-silabas-familia-c.js'
+import PaginaLeituraGatoPato from '../../../assets/pagina-leitura-gato-pato.js'
+import PaginaComplexasCCh from '../../../assets/pagina-complexas-c-ch.js'
+import PaginaColorirCavalo from '../../../assets/pagina-colorir-cavalo.js'
+import PaginaColorirVaca from '../../../assets/pagina-colorir-vaca.js'
 </script>
 
 <template>

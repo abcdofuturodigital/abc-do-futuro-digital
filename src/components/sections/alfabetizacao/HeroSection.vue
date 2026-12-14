@@ -1,10 +1,10 @@
 <script setup>
-import CapaCoordenacaoMotora from '../../assets/capa-coordenacao-motora.js'
-import CapaVogais from '../../assets/capa-vogais.js'
-import CapaSilabasSimples from '../../assets/capa-silabas-simples.js'
-import CapaSilabasComplexas from '../../assets/capa-silabas-complexas.js'
-import CapaLivroColorir from '../../assets/capa-livro-colorir.js'
-import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../config/product.js'
+import CapaCoordenacaoMotora from '../../../assets/capa-coordenacao-motora.js'
+import CapaVogais from '../../../assets/capa-vogais.js'
+import CapaSilabasSimples from '../../../assets/capa-silabas-simples.js'
+import CapaSilabasComplexas from '../../../assets/capa-silabas-complexas.js'
+import CapaLivroColorir from '../../../assets/capa-livro-colorir.js'
+import { HOTMART_CHECKOUT_URL, PRODUCT_PRICE_LABEL } from '../../../config/product.js'
 </script>
 
 <template>
