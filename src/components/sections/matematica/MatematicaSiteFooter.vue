@@ -1,5 +1,5 @@
 <script setup>
-import { MATEMATICA_WHATSAPP_URL } from '../../config/matematica-product.js'
+import { MATEMATICA_WHATSAPP_URL } from '../../../config/matematica-product.js'
 </script>
 
 <template>

@@ -1,9 +1,9 @@
 <script setup>
-import MathCover1stGrade from '../../assets/math-cover-1st-grade.js'
-import MathCover2ndGrade from '../../assets/math-cover-2nd-grade.js'
-import MathCover3rdGrade from '../../assets/math-cover-3rd-grade.js'
-import MathCover4thGrade from '../../assets/math-cover-4th-grade.js'
-import MathCover5thGrade from '../../assets/math-cover-5th-grade.js'
+import MathCover1stGrade from '../../../assets/math-cover-1st-grade.js'
+import MathCover2ndGrade from '../../../assets/math-cover-2nd-grade.js'
+import MathCover3rdGrade from '../../../assets/math-cover-3rd-grade.js'
+import MathCover4thGrade from '../../../assets/math-cover-4th-grade.js'
+import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
 </script>
 
 <template>

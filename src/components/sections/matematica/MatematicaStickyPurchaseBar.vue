@@ -3,7 +3,7 @@ import {
   MATEMATICA_CHECKOUT_URL,
   MATEMATICA_PRICE_LABEL,
   MATEMATICA_CONTENT_LABEL
-} from '../../config/matematica-product.js'
+} from '../../../config/matematica-product.js'
 </script>
 
 <template>

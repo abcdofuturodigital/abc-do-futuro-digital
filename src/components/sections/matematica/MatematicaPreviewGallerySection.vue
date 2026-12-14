@@ -1,12 +1,12 @@
 <script setup>
-import MathPage1stGradeMentalCalculation from '../../assets/math-page-1st-grade-mental-calculation.js'
-import MathPage2ndGradeGeometricSolids from '../../assets/math-page-2nd-grade-geometric-solids.js'
-import MathPage2ndGradeNumberChart from '../../assets/math-page-2nd-grade-number-chart.js'
-import MathPage3rdGradeGridPaper from '../../assets/math-page-3rd-grade-grid-paper.js'
-import MathPage3rdGradeFractions from '../../assets/math-page-3rd-grade-fractions.js'
-import MathPage4thGradeMultiples from '../../assets/math-page-4th-grade-multiples.js'
-import MathPage5thGradeDivision from '../../assets/math-page-5th-grade-division.js'
-import MathPage5thGradeFractionDecimalPercentage from '../../assets/math-page-5th-grade-fraction-decimal-percentage.js'
+import MathPage1stGradeMentalCalculation from '../../../assets/math-page-1st-grade-mental-calculation.js'
+import MathPage2ndGradeGeometricSolids from '../../../assets/math-page-2nd-grade-geometric-solids.js'
+import MathPage2ndGradeNumberChart from '../../../assets/math-page-2nd-grade-number-chart.js'
+import MathPage3rdGradeGridPaper from '../../../assets/math-page-3rd-grade-grid-paper.js'
+import MathPage3rdGradeFractions from '../../../assets/math-page-3rd-grade-fractions.js'
+import MathPage4thGradeMultiples from '../../../assets/math-page-4th-grade-multiples.js'
+import MathPage5thGradeDivision from '../../../assets/math-page-5th-grade-division.js'
+import MathPage5thGradeFractionDecimalPercentage from '../../../assets/math-page-5th-grade-fraction-decimal-percentage.js'
 </script>
 
 <template>
