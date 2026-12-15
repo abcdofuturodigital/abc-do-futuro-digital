@@ -16,8 +16,8 @@ const routes = [
     component: HomePage,
   },
   {
-    path: '/atividade-matematica',
-    name: 'matematica',
+    path: '/atividades-matematica',
+    name: 'ativadesmatematica',
     component: MatematicaPage,
   },
 ]
