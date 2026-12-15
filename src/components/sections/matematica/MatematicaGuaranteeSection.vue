@@ -8,7 +8,7 @@
 
 <style scoped>
 .guarantee {
-  background:var(--cream);
+  background:var(--color-bg-primary);
   text-align:center
 }
 .guarantee-seal {
