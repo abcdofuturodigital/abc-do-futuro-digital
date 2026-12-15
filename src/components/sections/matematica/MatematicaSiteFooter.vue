@@ -12,7 +12,7 @@ import { MATEMATICA_WHATSAPP_URL } from '../../../config/matematica-product.js'
 <style scoped>
 footer {
   background:var(--white);
-  border-top:1px solid var(--line);
+  border-top:1px solid var(--navy-soft);
   padding:26px 0 110px;
   text-align:center;
   color:var(--muted);

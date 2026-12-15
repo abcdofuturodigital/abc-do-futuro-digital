@@ -40,7 +40,7 @@ import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
 
 <style scoped>
 .kit {
-  background:var(--cream);
+  background:var(--color-bg-primary);
   padding-top:6px
 }
 .kit-grid {
@@ -51,7 +51,7 @@ import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
 }
 .kit-card {
   background:var(--white);
-  border:1px solid var(--line);
+  border:1px solid var(--navy-soft);
   border-radius:var(--radius);
   overflow:hidden;
   display:flex;

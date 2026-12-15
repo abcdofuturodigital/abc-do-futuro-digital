@@ -38,8 +38,8 @@
   margin:26px auto 0
 }
 details {
-  background:var(--cream);
-  border:1px solid var(--line);
+  background:var(--color-bg-primary);
+  border:1px solid var(--navy-soft);
   border-radius:14px;
   margin-bottom:11px;
   overflow:hidden

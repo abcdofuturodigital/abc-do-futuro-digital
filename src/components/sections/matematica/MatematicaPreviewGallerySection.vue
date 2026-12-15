@@ -63,8 +63,8 @@ import MathPage5thGradeFractionDecimalPercentage from '../../../assets/math-page
   margin-top:26px
 }
 .page {
-  background:var(--cream);
-  border:1px solid var(--line);
+  background:var(--color-bg-primary);
+  border:1px solid var(--navy-soft);
   border-radius:14px;
   padding:10px
 }
