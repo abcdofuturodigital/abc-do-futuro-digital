@@ -15,23 +15,23 @@ import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
     <div class="kit-grid">
       <article class="kit-card">
         <img :src="MathCover1stGrade" alt="Capa do caderno Atividades de Matemática 1º ano para imprimir" loading="lazy">
-        <div class="kit-body"><span class="tag">1º ano</span><h3>Matemática 1º ano</h3><p>Atividades de matemática do 1º ano, alinhadas à BNCC, prontas para imprimir. Gabarito incluído.</p></div>
+        <div class="kit-body"><h3>Matemática 1º ano BNCC</h3></div>
       </article>
       <article class="kit-card">
         <img :src="MathCover2ndGrade" alt="Capa do caderno Atividades de Matemática 2º ano para imprimir" loading="lazy">
-        <div class="kit-body"><span class="tag">2º ano</span><h3>Matemática 2º ano</h3><p>Atividades de matemática do 2º ano, alinhadas à BNCC, prontas para imprimir. Gabarito incluído.</p></div>
+        <div class="kit-body"><h3>Matemática 2º ano BNCC</h3></div>
       </article>
       <article class="kit-card">
         <img :src="MathCover3rdGrade" alt="Capa do caderno Atividades de Matemática 3º ano para imprimir" loading="lazy">
-        <div class="kit-body"><span class="tag">3º ano</span><h3>Matemática 3º ano</h3><p>Atividades de matemática do 3º ano, alinhadas à BNCC, prontas para imprimir. Gabarito incluído.</p></div>
+        <div class="kit-body"><h3>Matemática 3º ano BNCC</h3></div>
       </article>
       <article class="kit-card">
         <img :src="MathCover4thGrade" alt="Capa do caderno Atividades de Matemática 4º ano para imprimir" loading="lazy">
-        <div class="kit-body"><span class="tag">4º ano</span><h3>Matemática 4º ano</h3><p>Atividades de matemática do 4º ano, alinhadas à BNCC, prontas para imprimir. Gabarito incluído.</p></div>
+        <div class="kit-body"><h3>Matemática 4º ano BNCC</h3></div>
       </article>
       <article class="kit-card">
         <img :src="MathCover5thGrade" alt="Capa do caderno Atividades de Matemática 5º ano para imprimir" loading="lazy">
-        <div class="kit-body"><span class="tag">5º ano</span><h3>Matemática 5º ano</h3><p>Atividades de matemática do 5º ano, alinhadas à BNCC, prontas para imprimir. Gabarito incluído.</p></div>
+        <div class="kit-body"><h3>Matemática 5º ano BNCC</h3></div>
       </article>
     </div>
   </div>
@@ -70,7 +70,7 @@ import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
   gap:7px;
   flex:1
 }
-.tag {
+/*.tag {
   align-self:flex-start;
   white-space:nowrap;
   font-size:.74rem;
@@ -81,7 +81,7 @@ import MathCover5thGrade from '../../../assets/math-cover-5th-grade.js'
   border-radius:999px;
   background:var(--navy-soft);
   color:var(--navy)
-}
+}*/
 .kit-body h3 {
   font-size:1.12rem;
   min-height:2.36em

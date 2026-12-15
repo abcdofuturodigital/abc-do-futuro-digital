@@ -1,6 +1,7 @@
 <script setup>
 import MatematicaHeroSection from '../components/sections/matematica/MatematicaHeroSection.vue'
 import MatematicaIncludedSection from '../components/sections/matematica/MatematicaIncludedSection.vue'
+import MatematicaButtonSection from '../components/sections/matematica/MatematicaButtonSection.vue'
 import MatematicaPreviewGallerySection from '../components/sections/matematica/MatematicaPreviewGallerySection.vue'
 import MatematicaHowItWorksSection from '../components/sections/matematica/MatematicaHowItWorksSection.vue'
 import MatematicaOfferSection from '../components/sections/matematica/MatematicaOfferSection.vue'
@@ -14,6 +15,7 @@ import MatematicaStickyPurchaseBar from '../components/sections/matematica/Matem
   <main>
     <MatematicaHeroSection />
     <MatematicaIncludedSection />
+    <MatematicaButtonSection />
     <MatematicaPreviewGallerySection />
     <MatematicaHowItWorksSection />
     <MatematicaOfferSection />
