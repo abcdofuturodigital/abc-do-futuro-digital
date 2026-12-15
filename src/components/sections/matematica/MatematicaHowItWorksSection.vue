@@ -22,7 +22,7 @@
 
 <style scoped>
 .how-it-works {
-  background:var(--cream)
+  background:var(--color-bg-primary)
 }
 .steps {
   display:grid;
@@ -32,7 +32,7 @@
 }
 .step {
   background:var(--white);
-  border:1px solid var(--line);
+  border:1px solid var(--navy-soft);
   border-radius:var(--radius);
   padding:24px
 }

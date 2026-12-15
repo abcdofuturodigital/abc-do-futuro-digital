@@ -80,7 +80,7 @@ import {
 .offer-side {
   text-align:center;
   background:var(--white);
-  border:1px solid var(--line);
+  border:1px solid var(--navy-soft);
   border-radius:16px;
   padding:28px 22px
 }

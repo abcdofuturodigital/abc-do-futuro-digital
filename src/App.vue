@@ -13,6 +13,7 @@
   --orange-text:#B84A06;
   --gold:#F5B82E;
   --cream:#FFF9ED;
+  --color-bg-primary: #EEF6FF;
   --white:#FFFFFF;
   --ink:#000000;
   --muted:#000000;

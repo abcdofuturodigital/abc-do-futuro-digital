@@ -54,7 +54,7 @@ import {
 
 <style scoped>
 .hero {
-  background:var(--cream);
+  background:var(--color-bg-primary);
   padding:30px 0 46px;
   color:var(--ink);
   text-align:center
@@ -117,7 +117,7 @@ import {
   width:100%;
   max-width:580px;
   background:var(--white);
-  border:1px solid var(--line);
+  border:1px solid var(--navy-soft);
   border-radius:var(--radius);
   box-shadow:var(--shadow);
   padding:20px
