@@ -18,6 +18,8 @@
       t.src=v;s=b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t,s)}(window, document,'script',
       'https://connect.facebook.net/en_US/fbevents.js');
+      // O Vue Router envia PageView manualmente a cada rota; evita disparo automático duplicado.
+      fbq.disablePushState = true;
     </script>
   </head>
   <body>
