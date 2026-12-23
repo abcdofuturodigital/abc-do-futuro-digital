@@ -19,6 +19,10 @@ function getMetaPixel() {
     return null
   }
 
+  // O Vue Router controla os PageViews. Desativa o rastreamento automático
+  // de mudanças no History API para evitar PageViews duplicados em rotas SPA.
+  window.fbq.disablePushState = true
+
   return window.fbq
 }
 
