@@ -8,6 +8,7 @@ const DEFAULT_DESCRIPTION = '+200 páginas de atividades e gabaritos, prontas pa
 const MATEMATICA_DESCRIPTION = '+700 páginas de atividades de Matemática do 1º ao 5º ano, com 5 cadernos completos, gabaritos e certificado. Material em PDF, alinhado à BNCC e pronto para imprimir, para apoiar o ensino em casa ou na escola. Pagamento único de R$ 39,90, com garantia de 7 dias pela Hotmart.'
 
 const PIXEL_BY_ROUTE = {
+  home: '4601194393487433',
   kitalfabetizacao: '4601194393487433',
   ativadesmatematica: '1198115442784561',
 }
@@ -17,7 +18,7 @@ const initializedPixels = new Set()
 function trackRouteView(route) {
   const pixelId = PIXEL_BY_ROUTE[route.name]
 
-  // A página inicial não pertence a nenhum dos dois produtos.
+  // A página inicial e /kit-alfabetizacao representam o mesmo produto.
   if (!pixelId || typeof window.fbq !== 'function') return
 
   if (!initializedPixels.has(pixelId)) {
