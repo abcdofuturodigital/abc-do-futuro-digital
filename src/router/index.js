@@ -11,64 +11,21 @@ const PIXEL_BY_ROUTE = {
 }
 
 const initializedPixels = new Set()
-let activePixelId = null
-let checkoutClickListenerInstalled = false
-
-function getMetaPixel() {
-  if (typeof window === 'undefined' || typeof window.fbq !== 'function') {
-    return null
-  }
-
-  return window.fbq
-}
 
 function trackRouteView(route) {
-  const pixelId = PIXEL_BY_ROUTE[route.name] || null
-  activePixelId = pixelId
+  const pixelId = PIXEL_BY_ROUTE[route.name]
 
-  if (!pixelId) return
-
-  const fbq = getMetaPixel()
-  if (!fbq) {
-    console.warn('[Meta Pixel] fbq não está disponível nesta navegação.')
-    return
-  }
+  // A página inicial não pertence a nenhum dos dois produtos.
+  if (!pixelId || typeof window.fbq !== 'function') return
 
   if (!initializedPixels.has(pixelId)) {
-    fbq('init', pixelId)
+    window.fbq('init', pixelId)
     initializedPixels.add(pixelId)
   }
 
-  // trackSingle garante que cada rota envie eventos somente ao Pixel do produto.
-  fbq('trackSingle', pixelId, 'PageView')
-  fbq('trackSingle', pixelId, 'ViewContent')
-}
-
-function installCheckoutClickTracking() {
-  if (checkoutClickListenerInstalled || typeof window === 'undefined') return
-
-  window.addEventListener('click', (event) => {
-    const target = event.target instanceof Element ? event.target : event.target?.parentElement
-    const link = target?.closest('a[href]')
-
-    if (!link || !activePixelId) return
-
-    let destination
-    try {
-      destination = new URL(link.href, window.location.href)
-    } catch {
-      return
-    }
-
-    if (destination.hostname !== 'pay.hotmart.com') return
-
-    const fbq = getMetaPixel()
-    if (fbq) {
-      fbq('trackSingle', activePixelId, 'InitiateCheckout')
-    }
-  })
-
-  checkoutClickListenerInstalled = true
+  // Envia os eventos somente ao Pixel correspondente à rota atual.
+  window.fbq('trackSingle', pixelId, 'PageView')
+  window.fbq('trackSingle', pixelId, 'ViewContent')
 }
 
 const routes = [
@@ -96,8 +53,6 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes,
 })
-
-installCheckoutClickTracking()
 
 router.afterEach((to) => {
   document.title = to.meta.title || DEFAULT_TITLE
